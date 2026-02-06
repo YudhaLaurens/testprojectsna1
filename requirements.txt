@@ -1,0 +1,71 @@
+# ============================================
+# LIBRARY MANAGEMENT SYSTEM - REQUIREMENTS
+# ============================================
+
+# PHP Requirements
+PHP >= 8.2
+- PHP Extensions:
+  * BCMath
+  * Ctype
+  * cURL
+  * DOM
+  * Fileinfo
+  * JSON
+  * Mbstring
+  * OpenSSL
+  * PCRE
+  * PDO
+  * Tokenizer
+  * XML
+
+# Database
+MySQL >= 5.7 OR MariaDB >= 10.3
+
+# Composer
+Composer >= 2.0
+Download: https://getcomposer.org/download/
+
+# Node.js & NPM
+Node.js >= 18.0
+NPM >= 9.0
+Download: https://nodejs.org/
+
+# Web Server (Optional - for production)
+Apache OR Nginx
+
+# ============================================
+# INSTALLATION STEPS
+# ============================================
+
+1. Extract project files
+2. Open terminal in project directory
+3. Run setup script:
+   - Windows: setup.bat
+   - Linux/Mac: chmod +x setup.sh && ./setup.sh
+4. Configure .env file with your database credentials
+5. Import database: database/finpro.sql
+6. Run: php artisan migrate
+7. Access: http://localhost:8000
+
+# ============================================
+# QUICK INSTALL (Terminal)
+# ============================================
+
+Windows:
+  setup.bat
+
+Linux/Mac:
+  chmod +x setup.sh
+  ./setup.sh
+
+# ============================================
+# MANUAL INSTALL
+# ============================================
+
+1. composer install
+2. copy .env.example .env
+3. php artisan key:generate
+4. npm install
+5. npm run build
+6. php artisan migrate
+

@@ -1,0 +1,23 @@
+============================================
+LIBRARY MANAGEMENT SYSTEM - INSTALLATION
+============================================
+
+QUICK START:
+------------
+1. Extract all files
+2. Open terminal in project folder
+3. Run: setup.bat (Windows) or ./setup.sh (Linux/Mac)
+4. Configure .env file
+5. Import database/finpro.sql
+6. Run: php artisan migrate
+7. Start: php artisan serve
+
+REQUIREMENTS:
+-------------
+- PHP >= 8.2
+- Composer >= 2.0
+- Node.js >= 18.0
+- MySQL >= 5.7
+
+For detailed instructions, see README_INSTALL.md
+

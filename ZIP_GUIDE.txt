@@ -1,0 +1,77 @@
+============================================
+GUIDE: FILES TO EXCLUDE WHEN ZIPPING
+============================================
+
+DO NOT INCLUDE IN ZIP:
+-----------------------
+- node_modules/          (Will be reinstalled via npm install)
+- vendor/                (Will be reinstalled via composer install)
+- .env                   (Contains sensitive data, user must create)
+- storage/logs/*.log     (Log files)
+- .git/                  (Git repository)
+- .idea/                 (IDE files)
+- .vscode/               (IDE files)
+- .fleet/                (IDE files)
+- public/hot             (Vite hot reload file)
+
+MUST INCLUDE IN ZIP:
+--------------------
+- All source code (app/, resources/, routes/, etc.)
+- database/finpro.sql    (Database schema)
+- composer.json          (PHP dependencies)
+- package.json           (Node.js dependencies)
+- setup.bat              (Windows setup script)
+- setup.sh               (Linux/Mac setup script)
+- optimize.bat           (Optimization script)
+- optimize.sh            (Optimization script)
+- requirements.txt       (Requirements documentation)
+- README_INSTALL.md      (Installation guide)
+- INSTALL.txt            (Quick install guide)
+- .env.example           (Environment template)
+- public/build/          (Built assets - if optimized)
+
+RECOMMENDED ZIP STRUCTURE:
+--------------------------
+perpus.zip
+  ├── app/
+  ├── bootstrap/
+  ├── config/
+  ├── database/
+  │   └── finpro.sql
+  ├── public/
+  │   └── build/         (if optimized)
+  ├── resources/
+  ├── routes/
+  ├── storage/           (empty logs folder)
+  ├── tests/
+  ├── composer.json
+  ├── composer.lock
+  ├── package.json
+  ├── package-lock.json
+  ├── setup.bat
+  ├── setup.sh
+  ├── optimize.bat
+  ├── optimize.sh
+  ├── requirements.txt
+  ├── README_INSTALL.md
+  ├── INSTALL.txt
+  ├── .env.example
+  └── (other config files)
+
+BEFORE ZIPPING:
+--------------
+1. Run optimize.bat (Windows) or optimize.sh (Linux/Mac)
+2. This will remove node_modules and vendor
+3. Build production assets
+4. Clear caches
+
+AFTER EXTRACTION:
+-----------------
+1. User runs setup.bat or setup.sh
+2. Script installs all dependencies
+3. User configures .env
+4. User imports database
+5. User runs migrations
+
+============================================
+
